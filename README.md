@@ -134,6 +134,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -207,6 +208,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 | [3934-smallest-unique-subarray](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3934-smallest-unique-subarray) |
 ## Knapsack Problem
@@ -241,6 +243,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -258,4 +261,24 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
