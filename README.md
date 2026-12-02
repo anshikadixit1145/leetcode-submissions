@@ -15,6 +15,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -38,6 +39,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0128-longest-consecutive-sequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -55,6 +57,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [2747-count-zero-request-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -71,6 +74,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [0743-network-delay-time](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0743-network-delay-time) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
@@ -80,6 +84,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [0743-network-delay-time](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0743-network-delay-time) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 ## Union-Find
@@ -87,6 +92,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 | [2076-process-restricted-friend-requests](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2076-process-restricted-friend-requests) |
@@ -173,6 +179,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
