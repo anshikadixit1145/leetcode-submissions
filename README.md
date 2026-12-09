@@ -42,6 +42,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0128-longest-consecutive-sequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
+| [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
@@ -61,6 +62,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
+| [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [2747-count-zero-request-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -191,6 +193,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## String
 |  |
 | ------- |
+| [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
