@@ -27,6 +27,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [2256-minimum-average-difference](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
+| [2460-apply-operations-to-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2460-apply-operations-to-an-array) |
 | [2747-count-zero-request-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -130,6 +131,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
+| [2460-apply-operations-to-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
@@ -217,6 +219,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
+| [2460-apply-operations-to-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2460-apply-operations-to-an-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
