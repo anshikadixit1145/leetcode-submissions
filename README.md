@@ -24,6 +24,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 | [1882-process-tasks-using-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
 | [2256-minimum-average-difference](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
@@ -171,6 +172,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -312,6 +314,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
+| [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
 ## Combinatorics
 |  |
 | ------- |
