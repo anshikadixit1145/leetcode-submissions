@@ -15,6 +15,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
@@ -202,6 +203,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -210,6 +212,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
+| [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
 | [1844-replace-all-digits-with-characters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
