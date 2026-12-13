@@ -134,6 +134,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2460-apply-operations-to-an-array) |
+| [2810-faulty-keyboard](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2810-faulty-keyboard) |
 | [3360-stone-removal-game](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
@@ -217,6 +218,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [2810-faulty-keyboard](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2810-faulty-keyboard) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
