@@ -18,6 +18,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1331-rank-transform-of-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -123,6 +124,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 ## Counting
 |  |
@@ -148,6 +150,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
