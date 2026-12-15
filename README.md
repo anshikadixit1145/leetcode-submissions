@@ -25,6 +25,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 | [1882-process-tasks-using-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1882-process-tasks-using-servers) |
+| [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
@@ -100,6 +101,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
+| [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -112,6 +114,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
+| [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
@@ -121,6 +124,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
+| [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [2076-process-restricted-friend-requests](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
@@ -129,6 +133,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
+| [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 ## Counting
 |  |
