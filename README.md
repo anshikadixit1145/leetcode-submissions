@@ -15,6 +15,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1034-coloring-a-border](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
@@ -97,6 +98,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [0743-network-delay-time](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0743-network-delay-time) |
+| [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [1034-coloring-a-border](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -112,6 +114,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [0743-network-delay-time](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0743-network-delay-time) |
+| [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [1034-coloring-a-border](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -124,6 +127,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
+| [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
@@ -133,6 +137,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
+| [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [1034-coloring-a-border](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1034-coloring-a-border) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
