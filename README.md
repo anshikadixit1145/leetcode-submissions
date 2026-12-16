@@ -15,6 +15,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0665-non-decreasing-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0665-non-decreasing-array) |
 | [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1034-coloring-a-border](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1034-coloring-a-border) |
