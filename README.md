@@ -29,6 +29,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 | [1882-process-tasks-using-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1882-process-tasks-using-servers) |
 | [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
+| [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
