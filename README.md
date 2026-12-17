@@ -14,6 +14,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
+| [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0665-non-decreasing-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0665-non-decreasing-array) |
 | [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
@@ -71,6 +72,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Sliding Window
 |  |
 | ------- |
+| [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [2747-count-zero-request-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -171,6 +173,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Dynamic Programming
 |  |
 | ------- |
+| [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
