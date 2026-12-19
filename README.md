@@ -31,6 +31,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1882-process-tasks-using-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1882-process-tasks-using-servers) |
 | [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
@@ -252,6 +253,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
 | [1844-replace-all-digits-with-characters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -269,6 +271,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2460-apply-operations-to-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2460-apply-operations-to-an-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
