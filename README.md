@@ -34,6 +34,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2256-minimum-average-difference) |
@@ -219,6 +220,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
@@ -232,6 +234,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
