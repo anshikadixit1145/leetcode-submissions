@@ -29,6 +29,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
+| [1856-maximum-subarray-min-product](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1856-maximum-subarray-min-product) |
 | [1882-process-tasks-using-servers](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1882-process-tasks-using-servers) |
 | [1905-count-sub-islands](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1905-count-sub-islands) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -223,6 +224,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [1856-maximum-subarray-min-product](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1856-maximum-subarray-min-product) |
 | [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -238,6 +240,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [1856-maximum-subarray-min-product](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1856-maximum-subarray-min-product) |
 | [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
@@ -249,6 +252,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1856-maximum-subarray-min-product](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1856-maximum-subarray-min-product) |
 | [2256-minimum-average-difference](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -421,4 +425,8 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Cartesian Tree
+|  |
+| ------- |
+| [1856-maximum-subarray-min-product](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1856-maximum-subarray-min-product) |
 <!---LeetCode Topics End-->
