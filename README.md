@@ -19,6 +19,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0665-non-decreasing-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0665-non-decreasing-array) |
 | [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
+| [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [1034-coloring-a-border](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
@@ -179,6 +180,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | ------- |
 | [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -220,6 +222,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Stack
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -234,6 +237,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Monotonic Stack
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
