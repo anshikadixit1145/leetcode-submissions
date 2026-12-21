@@ -179,6 +179,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
 | [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
@@ -214,6 +215,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -260,6 +262,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## String
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
@@ -431,4 +434,8 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [1856-maximum-subarray-min-product](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1856-maximum-subarray-min-product) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
