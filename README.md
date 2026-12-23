@@ -66,6 +66,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
@@ -186,6 +187,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
 | [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -271,6 +273,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0848-shifting-letters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0848-shifting-letters) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
