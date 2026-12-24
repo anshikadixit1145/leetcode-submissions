@@ -213,6 +213,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3360-stone-removal-game) |
@@ -449,4 +450,8 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0044-wildcard-matching) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
