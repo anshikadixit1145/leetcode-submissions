@@ -9,6 +9,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0130-surrounded-regions) |
@@ -90,6 +91,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
@@ -304,6 +306,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
