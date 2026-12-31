@@ -36,6 +36,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2241-design-an-atm-machine](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2241-design-an-atm-machine) |
@@ -74,6 +75,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1331-rank-transform-of-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
@@ -170,6 +172,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
@@ -289,6 +292,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
