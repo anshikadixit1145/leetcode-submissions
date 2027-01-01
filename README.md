@@ -353,6 +353,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [1631-path-with-minimum-effort](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1631-path-with-minimum-effort) |
 | [3934-smallest-unique-subarray](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3934-smallest-unique-subarray) |
@@ -479,4 +480,8 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
