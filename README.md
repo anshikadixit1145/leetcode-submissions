@@ -76,6 +76,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1331-rank-transform-of-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
+| [1805-number-of-different-integers-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
@@ -292,6 +293,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1396-design-underground-system](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1396-design-underground-system) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1805-number-of-different-integers-in-a-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
