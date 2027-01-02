@@ -16,6 +16,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
 | [0413-arithmetic-slices](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0413-arithmetic-slices) |
+| [0414-third-maximum-number](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0665-non-decreasing-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0665-non-decreasing-array) |
 | [0827-making-a-large-island](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0827-making-a-large-island) |
@@ -99,6 +100,7 @@ A structured record of Data Structures and Algorithms practice in Java, organize
 | [0075-sort-colors](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0229-majority-element-ii) |
+| [0414-third-maximum-number](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0414-third-maximum-number) |
 | [0791-custom-sort-string](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/anshikadixit1145/leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
